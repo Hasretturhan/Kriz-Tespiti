@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortam
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# Sistem dosyaları
+.DS_Store
+
+# Veri dosyaları (istersen düzenleyebilirsin)
+data/raw/
+data/processed/*.zip
+data/processed/*.csv
+data/processed/*.xlsx
+
+# Modeller (büyük dosyalar)
+models/
+*.keras
+*.h5
+*.pt
+*.bin
